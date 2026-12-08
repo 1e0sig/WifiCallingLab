@@ -6,6 +6,14 @@ WFC Control for Android and Magisk
 更新桌面和连接成功通知的图标。下载模块 ZIP，在 Magisk 中安装后重启。[下载正式版](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.9)
 
 
+## Magisk 稳定性候选版 0.5.10-rc.2
+
+[下载候选版、源码和验证说明](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.10-rc.2)
+
+基于原版 0.5.9，增加 IMS 持续故障的有限恢复并缩短重连等待。仅在 Redmi Note 12 Turbo（marble）、Android 17 官改 ROM、Magisk 31.1、VOXI 单实体 SIM 环境验证；**长期稳定性、息屏及其他网络仍待观察，其他机型和运营商未经验证。** Wi-Fi 关闭约 130 秒、App 停止的单轮测试，从重新打开 Wi-Fi 至后台确认连接约 46 秒。
+
+在 Magisk 安装候选版 ZIP 后重启；解锁确认版本，保持飞行模式开启、移动数据关闭并连接 Wi-Fi，在工具页启用后台自动恢复。卡槽提示继续使用已有 LSPosed 体验优化模块。正式版仍为上方的 0.5.9；候选版具体条件、回退步骤及观察限制见发布页附带说明。
+
 ## Magisk / Shizuku 整合预览版 0.6.0-preview.2
 
 [下载整合版 APK、Magisk 模块及源码](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.6.0-preview.2)
