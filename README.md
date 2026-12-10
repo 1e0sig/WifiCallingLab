@@ -6,6 +6,16 @@ WFC Control for Android and Magisk
 更新桌面和连接成功通知的图标。下载模块 ZIP，在 Magisk 中安装后重启。[下载正式版](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.9)
 
 
+## Wi-Fi Calling 体验优化 0.3.0
+
+[下载合并 LSPosed 模块、源码与说明](https://github.com/1e0sig/WifiCallingLab/releases/tag/experience-v0.3.0)
+
+新增隐藏状态栏飞机图标，保留控制中心飞行模式按钮；原有卡槽提示拦截和 5 秒三连点关闭防误触代码不变。此功能不改飞行模式、移动数据、IMS 或系统图标隐藏设置。
+
+覆盖安装同签名 APK，LSPosed 沿用电话服务和系统界面两个作用域，重载系统界面或重启后生效。新装时需启用该模块及两个作用域。恢复可停用模块并重载/重启。
+
+已在 Redmi Note 12 Turbo（marble）、Android 17 官改 ROM、Magisk 31.1、现有 LSPosed 和 VOXI 环境检查桌面/App/控制中心顶部的隐藏效果，WLAN IMS 语音及实际飞行模式保持正常。其他环境、锁屏、整机重启和系统升级仍待验证；Wi-Fi Calling 仅在 VOXI 验证过。详细范围见发布页 VALIDATION.md。
+
 ## 分阶段诊断预览版 0.5.11-preview.1（基础流程已实测）
 
 [下载 APK、Magisk 模块、源码与验证说明](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.1)
