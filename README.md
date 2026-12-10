@@ -6,6 +6,16 @@ WFC Control for Android and Magisk
 更新桌面和连接成功通知的图标。下载模块 ZIP，在 Magisk 中安装后重启。[下载正式版](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.9)
 
 
+## 分阶段诊断预览版 0.5.11-preview.1（真机未验证）
+
+[下载 APK、Magisk 模块、源码与操作说明](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.1)
+
+新增「工具与诊断 → 分阶段诊断」，显示 SIM、OMAPI、USIM/ISIM 通道、ePDG 响应和系统 IMS 的验证进度。**新诊断功能未经真机验证，真实 AKA 本版不执行、始终未验证。** 通道打开或 ePDG 有响应都不等于鉴权或 WFC 注册成功。
+
+已有原版 Magisk 模块可直接安装 APK 升级 App；后台仍是原有模块版本。首次安装或需版本一致，在 Magisk 安装本版 ZIP 并重启。保持飞行模式开启、移动数据关闭、Wi-Fi 已连接；在工具页选择 SIM，点「分阶段诊断 → 开始诊断」，完成后可分享摘要。诊断不切卡、不下电，也不改变系统 IMS 开关。
+
+目标环境为 Redmi Note 12 Turbo（marble）、Android 17 官改 ROM、Magisk 31.1、VOXI；原有连接能力仅在 VOXI 验证过，新增诊断及其他设备/运营商未经验证。本版基于下方 rc.2，后台连接逻辑未改。停止、数据范围、读取器映射限制和回退步骤见发布页附带说明。
+
 ## Magisk 稳定性候选版 0.5.10-rc.2
 
 [下载候选版、源码和验证说明](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.10-rc.2)
