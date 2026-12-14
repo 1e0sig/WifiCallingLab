@@ -16,6 +16,17 @@ WFC Control for Android and Magisk
 
 已在 Redmi Note 12 Turbo（marble）、Android 17 官改 ROM、Magisk 31.1、现有 LSPosed 和 VOXI 环境检查桌面/App/控制中心顶部的隐藏效果，WLAN IMS 语音及实际飞行模式保持正常。其他环境、锁屏、整机重启和系统升级仍待验证；Wi-Fi Calling 仅在 VOXI 验证过。详细范围见发布页 VALIDATION.md。
 
+## 回连状态与监听优化预览版 0.5.11-preview.6
+
+[下载应用、Magisk 模块、源码和验证记录](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.6)
+
+**真机未验证。** 已完成 417 项本地检查。需已实测的版本可使用 [preview.5](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.5)。此前仅在 Redmi Note 12 Turbo、Android 17 官改 ROM、Magisk 31.1、单张 VOXI 上验证。
+
+- 正常的 IMS 监听在手动连接成功后继续使用。识别到目标卡正由后台恢复时，暂时收起重复操作入口。
+- 修正短探测跨越重试额度重置时间的判断。网络监听正常且无待重置额度时，离开 Wi-Fi 后直接使用低频复查。
+
+覆盖安装同签名 APK，在 Magisk 安装同版本模块并重启。开启飞行模式，关闭移动数据并连接 Wi-Fi。在「⋯」核对目标 SIM 和两个开关，展开「恢复记录」查看结果。完整操作与回退步骤见附件。
+
 ## 恢复时间轴与后台优化预览版 0.5.11-preview.5
 
 [下载应用、Magisk 模块、源码和验证记录](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.5)
