@@ -16,6 +16,19 @@ WFC Control for Android and Magisk
 
 已在 Redmi Note 12 Turbo（marble）、Android 17 官改 ROM、Magisk 31.1、现有 LSPosed 和 VOXI 环境检查桌面/App/控制中心顶部的隐藏效果，WLAN IMS 语音及实际飞行模式保持正常。其他环境、锁屏、整机重启和系统升级仍待验证；Wi-Fi Calling 仅在 VOXI 验证过。详细范围见发布页 VALIDATION.md。
 
+## SIM Control 预览版 0.5.11-preview.8
+
+[下载应用、Magisk 模块、体验优化 APK、源码和验证清单](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.8)
+
+**真机未验证。** WFC Control 更名为 SIM Control，沿用原包名和签名。此前仅在 Redmi Note 12 Turbo、Android 17 官改 ROM、Magisk 31.1、单张 VOXI 上验证过早期版本的 WFC。新增功能适用于有系统 USIM 菜单的实体 eUICC，仅支持一张活动实体卡，需要 Root。
+
+1. 保持飞行模式开启、移动数据关闭。已有独立更新的用户先覆盖安装 APK，再安装同版 Magisk ZIP。使用过旧体验优化模块的用户请覆盖安装 0.4.0-preview.1 或停用旧版，旧版仍会全局生效。LSPosed 只选电话服务和系统界面。重启解锁。
+2. 打开「管理 SIM」或「切卡」，确认当前是 VOXI 后绑定。未绑定暂停 WFC 恢复。回到「⋯」核对卡槽、Wi-Fi Calling 与后台自动恢复，连接已通过系统验证的 Wi-Fi。
+3. 点「固定 USIM 到桌面」并在桌面确认。选卡时点「打开 USIM 选卡」，确认中断蜂窝后在系统菜单选中并启用目标卡，返回 App 等待识别。
+4. 切到上网卡先保留飞行模式。核对卡名和资费后再次确认「开启蜂窝上网」才会退出飞行模式。切回 VOXI 也从本入口进入。订阅不明、另一张同归属网卡或多卡活动时拒绝开启蜂窝。应用无法阻止系统或外部操作自行接入基站。
+
+主应用 543 项本地检查、32 项切卡流程模拟及 15 项体验模块策略检查通过。完整步骤和回退见附件 README.md。回退前先切回 VOXI，旧版没有按卡保护。
+
 ## 自适应回连预览版 0.5.11-preview.7
 
 [下载应用、Magisk 模块、源码和验证记录](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.7)
