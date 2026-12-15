@@ -16,6 +16,19 @@ WFC Control for Android and Magisk
 
 已在 Redmi Note 12 Turbo（marble）、Android 17 官改 ROM、Magisk 31.1、现有 LSPosed 和 VOXI 环境检查桌面/App/控制中心顶部的隐藏效果，WLAN IMS 语音及实际飞行模式保持正常。其他环境、锁屏、整机重启和系统升级仍待验证；Wi-Fi Calling 仅在 VOXI 验证过。详细范围见发布页 VALIDATION.md。
 
+## SIM Control 预览版 0.5.11-preview.10
+
+[下载应用、Magisk 模块、体验优化 APK、源码和验证清单](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.10)
+
+**部分实测。** 在 Redmi Note 12 Turbo、Android 17 官改 ROM、Magisk 31.1 上临时运行新版读卡代码，已验证 VOXI 原卡重读，原有后台随后确认 WFC 恢复。376 次双槽无线电采样全部为关闭。完整往返切卡在 preview.9 做过，本版尚未实测完整往返和蜂窝上网。
+
+1. 在飞行模式下覆盖安装同签名 APK 和同版 Magisk 模块，重启解锁。已升级体验模块至 0.4.0-preview.1 的用户无需重装。现有 VOXI 绑定保留。
+2. 在「切卡」进入 USIM 菜单并启用目标卡，返回后若仍显示原卡，新版会等待系统刷新，必要时自动重启 SIM 一次，即使只查看菜单也可能短暂中断 WFC。失败或卡片不符时请保持飞行模式，使用 USIM 的「Refresh 刷新」。
+3. 「核验上网卡」会重新读取卡片。核对卡名和资费后，另行确认才允许退出飞行模式。切回 VOXI 也必须从 App 进入。系统或外部程序的操作不受此保护。
+4. 回到原卡槽时增加等待身份字段的时间，读到其他卡立即停止。误报修复已通过模拟，仍待真机复现。
+
+主应用 543 项检查、54 项切卡模拟及 15 项体验模块策略检查通过。详细步骤及回退见附件 README.md。
+
 ## SIM Control 预览版 0.5.11-preview.9
 
 真机补测已确认 VOXI 绑定后 WFC 自动恢复，IMS 走 WLAN 且语音可用。桌面 USIM 快捷方式可打开管理页，进入系统菜单后不换卡返回，WFC 保持在线。一次回连在原槽就绪后报订阅变化，约 8 秒后系统确认恢复，仍需复测。后续完成一次 VOXI → 上网卡 → VOXI 往返。上网卡识别后 WFC 策略暂停，切回后系统自行恢复 WLAN 注册及语音，恢复阶段记录 6 秒，不含选卡与读卡。固定入口仍在。双槽无线电约每 200 毫秒采样一次，1,876 次均报告关闭，无法排除采样间隙。未测试开启蜂窝或快捷方式跨重启保留。
