@@ -16,6 +16,17 @@ WFC Control for Android and Magisk
 
 已在 Redmi Note 12 Turbo（marble）、Android 17 官改 ROM、Magisk 31.1、现有 LSPosed 和 VOXI 环境检查桌面/App/控制中心顶部的隐藏效果，WLAN IMS 语音及实际飞行模式保持正常。其他环境、锁屏、整机重启和系统升级仍待验证；Wi-Fi Calling 仅在 VOXI 验证过。详细范围见发布页 VALIDATION.md。
 
+## SIM Control 预览版 0.5.11-preview.15
+
+[下载应用、Magisk 模块、体验优化 APK、源码和验证清单](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.15)
+
+**预览版。** 红米 Note 12 Turbo、Android 17 官改 ROM、Magisk 31.1、BeeSIM 1.3.6。仅 VOXI 有 WFC 实测记录。已验证本版沿用的后台选卡流程和 CMHK 蜂窝入网。**CMHK 使用 LTE 后切回 VOXI，WFC 可能无法自动恢复**。请勿将选卡成功视为通话可用。
+
+1. 开启飞行模式，关闭移动数据。覆盖安装同版 APK 和 Magisk ZIP，更新体验优化 APK 至 0.4.0-preview.4。后台选卡需在 LSPosed 给「SIM Control 体验优化」勾选 USIM 卡应用（com.android.stk）。电话服务及系统界面用于换槽提示处理和防误触。重启并解锁。
+2. 通过首页「管理」绑定 VOXI，已有绑定保留。只保留应用内的 USIM 入口。需单张实体 eUICC，且系统能唯一识别 CMHK 与 VOXI。菜单或身份不匹配会停止自动选择，可从「管理」手动处理。
+3. 「切到上网」首次需确认，之后点击会自动选中 CMHK，重新核验后退出飞行模式并开启移动数据，可能产生漫游费。可在「管理」取消一键授权。
+4. 「切到保号」先开启飞行模式并确认无线电关闭，再选择 VOXI。保持亮屏解锁。卡片识别与 WFC 恢复分别核对，IMS 回调延迟时额外检查 WLAN 语音能力。外部操作不受本应用约束。
+
 ## SIM Control 预览版 0.5.11-preview.12
 
 **已知问题** 本版后台选卡在真机首次测试时停在 eSIM 列表，未选择目标卡。请暂勿使用一键切换。如已停在菜单，请保持飞行模式、退出菜单，从「管理」刷新并确认卡片及 WFC。
