@@ -18,6 +18,8 @@ WFC Control for Android and Magisk
 
 ## SIM Control 预览版 0.5.11-preview.9
 
+真机补测已确认 VOXI 绑定后 WFC 自动恢复，IMS 走 WLAN 且语音可用。桌面 USIM 快捷方式可打开管理页，进入系统菜单后不换卡返回，WFC 保持在线。一次回连在原槽就绪后报订阅变化，约 8 秒后系统确认恢复，仍需复测。未验证快捷方式跨重启保留、实际更换配置或开启蜂窝。
+
 [下载应用、Magisk 模块、体验优化 APK、源码和验证清单](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.9)
 
 **部分实测。** preview.8 在测试 ROM 上无法通过 Root 进程直接读取系统设置，preview.9 改用系统服务查询。已在飞行模式下验证升级重启、双槽无线电关闭、SIM 识别与未绑定时暂停自动恢复。未验证完整双向切卡或蜂窝上网，开机早期无法连续观测无线电。 仅在 Redmi Note 12 Turbo、Android 17 官改 ROM、Magisk 31.1、单张 VOXI 上测试。新增功能适用于有系统 USIM 菜单的实体 eUICC，仅支持一张活动实体卡，需要 Root。
