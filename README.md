@@ -18,6 +18,8 @@ WFC Control for Android and Magisk
 
 ## SIM Control 预览版 0.5.11-preview.12
 
+**已知问题** 本版后台选卡在真机首次测试时停在 eSIM 列表，未选择目标卡。请暂勿使用一键切换。如已停在菜单，请保持飞行模式、退出菜单，从「管理」刷新并确认卡片及 WFC。
+
 [下载应用、Magisk 模块、体验优化 APK、源码和验证清单](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11-preview.12)
 
 **预览版。** 红米 Note 12 Turbo、Android 17 官改 ROM、Magisk 31.1、BeeSIM 1.3.6。仅 VOXI 有 WFC 实测记录。新版已在真机核对 WLAN 语音判定和旧入口停用。后台选卡、换槽弹窗及切回后的回连耗时待重启验证。蜂窝上网和漫游未测试。
