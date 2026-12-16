@@ -1,9 +1,29 @@
 # WifiCallingLab
-WFC Control for Android and Magisk
 
-## Magisk 正式版 0.5.9
+## SIM Control 0.5.11 正式版
 
-更新桌面和连接成功通知的图标。下载模块 ZIP，在 Magisk 中安装后重启。[下载正式版](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.9)
+[下载正式版及源码](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.11) · [安装与使用说明](https://github.com/1e0sig/WifiCallingLab/releases/download/v0.5.11/README.md) · [真机验证](https://github.com/1e0sig/WifiCallingLab/releases/download/v0.5.11/DEVICE-VALIDATION.md)
+
+**Wi-Fi Calling 仅验证 VOXI，上网卡仅验证 CMHK。** 实测环境为 Redmi Note 12 Turbo（marble）、Android 17 官改 ROM、Magisk 31.1 和 BeeSIM 1.3.6。需两槽可拆卸、只插一张实体 eUICC，系统能唯一识别这两张卡。其他环境未验证。
+
+一键切换将 CMHK 放在逻辑卡一，将 VOXI 放在逻辑卡二。换槽前先撤销旧订阅，复电后重新核对卡片。无需挪动实体卡。测试中 CMHK 注册 LTE 并通过系统联网验证，从首页点「切到保号」到确认 WLAN 语音可用约 31 秒，未重启。一次往返的结果不代表所有网络和设备。
+
+### 安装与操作
+
+1. 保留旧包，开启飞行模式、关闭移动数据，连上 Wi-Fi。安装同版 APK，在 Magisk 安装 `WifiCallingLab-Magisk-0.5.11.zip`。只更新 APK 不会更新后台。
+2. 一键切卡还需同页的 `WfcExperienceGuard-0.4.0-preview.4.apk`，沿用上版。LSPosed 中启用「SIM Control 体验优化」，勾选「USIM 卡应用」。电话服务和系统界面分别用于处理切换提示和飞行模式防误触。重启并解锁。
+3. 允许电话、通知和 Magisk 授权。在「管理」核对并绑定 VOXI。已绑定无需重复。在「⋯」开启 Wi-Fi Calling 和后台自动恢复。
+4. 「切到上网」首次确认后，后续点击会自动选择 CMHK，核实身份和默认数据卡后开启蜂窝，可能产生流量或漫游费用。不代开数据漫游。可在「管理」取消一键授权。
+5. 「切到保号」先开启飞行模式并核实无线电关闭，再选 VOXI 并回到逻辑卡二。等首页显示「Wi-Fi Calling 已连接」。身份不明、卡槽未恢复时请保持飞行模式，先从「管理」核实，勿手动打开蜂窝。
+
+分槽只作用于本应用的一键切换，无法约束系统设置、手动 USIM 选卡或其他应用。换槽期间服务会短暂中断。首次安装和模块升级需重启，日常往返实测无需重启。
+
+<details>
+<summary>历史版本、旧设备说明与实验性 ADB 版</summary>
+
+## 历史正式版 0.5.9
+
+更新桌面和连接成功通知的图标。下载模块 ZIP，在 Magisk 中安装后重启。[下载 0.5.9](https://github.com/1e0sig/WifiCallingLab/releases/tag/v0.5.9)
 
 
 ## Wi-Fi Calling 体验优化 0.3.0
@@ -210,3 +230,5 @@ WFC 在线时保留 IMS 监听，状态变化时立即复查。在线且监听�
 6. 如果界面提示卡槽恢复待确认，保持 SIM 原样、飞行模式开启，重新连上 Shizuku 后点「恢复原卡槽」。恢复确认前请保留 APK 及应用数据，其中保存了原始映射。
 
 首次试用建议避开依赖通话的时段。若试用时设备已运行 Magisk 版，请先在原版关闭后台自动重连，避免两个程序同时切槽。
+
+</details>
